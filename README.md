@@ -17,6 +17,6 @@ Test the code on two different phones, at the distance people will scan it from.
 
 ## Help
 
-Write to info@deeptechaiitsolutions.com.
+Write to admin@deepnodeaiitsolutions.com.
 
 Made by [DeepNode AI & IT Solutions](https://deeptechaiitsolutions.com/).
